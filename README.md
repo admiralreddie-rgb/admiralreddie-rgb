@@ -11,6 +11,7 @@
 
 ![C#](https://img.shields.io/badge/C%23-285865?style=for-the-badge&logo=csharp&logoColor=FFF0D5)
 ![Kotlin](https://img.shields.io/badge/Kotlin-285865?style=for-the-badge&logo=kotlin&logoColor=FFF0D5)
+![PowerShell](https://img.shields.io/badge/PowerShell-285865?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-285865?style=for-the-badge&logo=html5&logoColor=FFF0D5)
 ![CSS3](https://img.shields.io/badge/CSS3-285865?style=for-the-badge&logo=css&logoColor=FFF0D5)
 ![Node.js](https://img.shields.io/badge/Node.js-285865?style=for-the-badge&logo=nodedotjs&logoColor=FFF0D5)
