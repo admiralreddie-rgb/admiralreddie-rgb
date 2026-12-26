@@ -3,7 +3,7 @@
 ## Current Projects
 
 - **Moonshot-Club** · A simulator for practicing stock trading.
-- **Stationskompass.de** · A review portal for DLRG lifeguard stations on Germany’s North Sea and Baltic Sea coasts.
+- **[Stationskompass.de](https://stationskompass.de/)** · A review portal for DLRG lifeguard stations on Germany’s North Sea and Baltic Sea coasts.
 
 ## Tech Stack
 
