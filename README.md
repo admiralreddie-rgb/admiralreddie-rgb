@@ -1,5 +1,5 @@
 # 💫 About Me:
-Working on a Simulator for Trading Stocks
+Working on a Simulator for Trading Stocks and a Review Portal for DLRG Stations at the North and Baltic Sea
 
 
 # 💻 Tech Stack:
